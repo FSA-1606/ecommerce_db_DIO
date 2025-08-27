@@ -31,9 +31,9 @@ O modelo foi construído levando em conta os principais processos de um sistema 
 
 ---
 
-## 🚀 Próximos Passos
+## Próximos Passos
 
-- Implementar o script SQL (`CREATE TABLE`) com base no DER.  
+- Implementar o script SQL (`CREATE TABLE`) com base no ERR.  
 - Popular o banco com dados de teste.  
 - Criar consultas SQL para análise de vendas e clientes.
 
